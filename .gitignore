@@ -1,0 +1,5 @@
+~$*.docx
+~$*.doc
+*.tmp
+Thumbs.db
+.DS_Store
